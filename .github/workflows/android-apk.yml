@@ -26,10 +26,13 @@ jobs:
           java-version: '17'
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
 
-      - name: Install Android SDK
-        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+      - name: Install Android SDK packages
+        run: |
+          sdkmanager --install \
+            "platforms;android-35" \
+            "build-tools;35.0.0"
 
       - name: Generate Android project
         shell: bash
@@ -47,9 +50,10 @@ jobs:
             cp -R public android/app/src/main/assets/
           fi
 
-          # Add custom app icon
+          # Custom Khalil Engineering Calculator icon
           test -f assets/khalil-app-icon.png
-          cp assets/khalil-app-icon.png android/app/src/main/res/drawable-nodpi/ic_launcher.png
+          cp assets/khalil-app-icon.png \
+            android/app/src/main/res/drawable-nodpi/ic_launcher.png
 
           cat > android/settings.gradle <<'EOF'
           pluginManagement {
