@@ -44,17 +44,19 @@ jobs:
           mkdir -p android/app/src/main/res/drawable-nodpi
           mkdir -p android/app/src/main/java/com/khaliletana/engineeringcalculator
 
+          # Copy calculator website files
           cp index.html style.css script.js android/app/src/main/assets/
 
           if [ -d public ]; then
             cp -R public android/app/src/main/assets/
           fi
 
-          # Custom Khalil Engineering Calculator icon
-          test -f assets/khalil-app-icon.png
-          cp assets/khalil-app-icon.png \
+          # Copy custom Khalil app icon
+          test -f assets/khalil-engineering-calculator-icon.png
+          cp assets/khalil-engineering-calculator-icon.png \
             android/app/src/main/res/drawable-nodpi/ic_launcher.png
 
+          # Android project settings
           cat > android/settings.gradle <<'EOF'
           pluginManagement {
               repositories {
@@ -153,6 +155,7 @@ jobs:
           </resources>
           EOF
 
+          # Android WebView application
           cat > android/app/src/main/java/com/khaliletana/engineeringcalculator/MainActivity.java <<'EOF'
           package com.khaliletana.engineeringcalculator;
 
