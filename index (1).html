@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="public/images/logo.svg">
+<title>Khalil Engineering Calculator</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="app">
+<div id="splash">
+<img src="public/images/logo.svg" alt="Khalil logo" width="120" style="max-width:60%;height:auto" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><svg style="display:none" width="120" height="110" viewBox="0 0 120 110" aria-label="Khalil logo"><path d="M10 8h22v94H10z" fill="#8fb0e0"/><path d="M34 55 72 8h28L58 56l44 46H72z" fill="#c9d8f0"/><rect x="66" y="40" width="46" height="56" rx="9" fill="#10243D" stroke="#F5BD4F" stroke-width="4"/><rect x="73" y="47" width="32" height="12" rx="2" fill="#F5BD4F"/><g fill="#F5BD4F"><circle cx="76" cy="69" r="3"/><circle cx="89" cy="69" r="3"/><circle cx="102" cy="69" r="3"/><circle cx="76" cy="80" r="3"/><circle cx="89" cy="80" r="3"/><circle cx="102" cy="80" r="3"/></g></svg>
+<h1>Khalil<span>Engineering Calculator</span></h1>
+<div class="tag">SCIENTIFIC CALCULATOR<br>FOR A SMARTER TOMORROW</div>
+<p style="color:#A8BCD3;max-width:300px;margin:0">Precision tools for students and professionals: scientific calculator, matrices, complex numbers, calculus, statistics and unit conversion.</p>
+<div class="feat"><div><b>⚡</b>Fast &amp; Reliable</div><div><b>◎</b>Accurate Results</div><div><b>⚙</b>Advanced Functions</div><div><b>⛨</b>Built for Engineers</div></div>
+<button class="btn" style="max-width:300px" onclick="startApp()">Get Started →</button>
+<div class="sub" style="margin-top:14px">Developed by Khalil Etana</div>
+</div>
+
+<main>
+<section class="screen on" id="s-calc">
+<div class="hd"><button class="ic" onclick="go('more')" aria-label="Menu">☰</button><div style="text-align:center"><b>Khalil</b><div class="sub gold">Engineering Calculator</div></div><button class="ic" onclick="go('more','settings')" aria-label="Settings">⚙</button></div>
+<div class="disp"><span class="m" id="mode">DEG</span><div id="ex"></div><div id="res" title="Tap to copy" onclick="copyRes()">0</div></div>
+<div class="keys" id="keys"></div>
+</section>
+
+<section class="screen" id="s-fn">
+<div class="hd"><h2>Functions</h2></div>
+<input id="q" placeholder="Search functions…" aria-label="Search functions">
+<div class="chips" id="cats"></div><div class="grid" id="fgrid"></div>
+</section>
+
+<section class="screen" id="s-hist">
+<div class="hd"><h2>🕘 History</h2><button class="ic" onclick="askClear()" aria-label="Delete history">🗑</button></div>
+<div class="chips" id="hf"></div><div id="hl"></div>
+<button class="btn o" onclick="askClear()">🗑 Clear History</button>
+</section>
+
+<section class="screen" id="s-more">
+<div class="hd"><h2>More</h2></div>
+<div class="chips" id="mt"></div><div id="mb"></div>
+</section>
+</main>
+
+<nav id="nav"></nav>
+<div id="sheet" onclick="if(event.target===this)closeSheet()"><div id="sheetc"></div></div>
+</div>
+
+<script src="script.js"></script></body></html>
