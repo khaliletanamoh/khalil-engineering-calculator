@@ -1,10 +1,11 @@
-const CACHE_NAME = "khalil-calculator-v1";
+const CACHE_NAME = "khalil-calculator-v2";
 
 const FILES_TO_CACHE = [
   "./",
   "./index.html",
   "./style.css",
   "./script.js",
+  "./manifest.webmanifest",
   "./assets/khalil-engineering-calculator-icon.png"
 ];
 
