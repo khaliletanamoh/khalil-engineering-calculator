@@ -1,0 +1,20 @@
+
+{
+  "id": "/khalil-engineering-calculator/",
+  "name": "Khalil Engineering Calculator",
+  "short_name": "Khalil Calculator",
+  "description": "Scientific and engineering calculator",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071A3A",
+  "theme_color": "#071A3A",
+  "icons": [
+    {
+      "src": "assets/khalil-engineering-calculator-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
